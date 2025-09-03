@@ -1,0 +1,153 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Earthquake Visualizer Design System - Geological/Seismic Monitoring Theme
+All colors MUST be HSL. Deep oceanic blues with vibrant warning colors for earthquake severity.
+*/
+
+@layer base {
+  :root {
+    /* Base ocean/geological theme */
+    --background: 215 28% 7%;
+    --foreground: 210 40% 98%;
+
+    --card: 215 30% 9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 215 30% 9%;
+    --popover-foreground: 210 40% 98%;
+
+    /* Deep teal primary for seismic theme */
+    --primary: 189 94% 43%;
+    --primary-foreground: 210 40% 98%;
+
+    /* Muted geological tones */
+    --secondary: 215 25% 15%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 215 25% 12%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 189 94% 43%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 215 25% 18%;
+    --input: 215 25% 15%;
+    --ring: 189 94% 43%;
+
+    --radius: 0.75rem;
+    
+    /* Earthquake severity colors */
+    --earthquake-low: 120 60% 50%;     /* Green for < 3.0 magnitude */
+    --earthquake-medium: 35 100% 55%;   /* Orange for 3.0-5.0 magnitude */
+    --earthquake-high: 0 84% 60%;       /* Red for > 5.0 magnitude */
+    
+    /* Gradients for depth and movement */
+    --gradient-seismic: linear-gradient(135deg, hsl(189 94% 43%), hsl(200 100% 35%));
+    --gradient-depth: linear-gradient(180deg, hsl(215 28% 7%), hsl(215 30% 12%));
+    --gradient-warning: linear-gradient(135deg, hsl(35 100% 55%), hsl(0 84% 60%));
+    
+    /* Shadows with seismic glow */
+    --shadow-seismic: 0 10px 30px -10px hsl(189 94% 43% / 0.4);
+    --shadow-earthquake: 0 0 20px hsl(var(--earthquake-medium) / 0.3);
+    
+    /* Animations */
+    --transition-seismic: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --pulse-duration: 2s;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  /* Light mode for daytime seismic monitoring */
+  .light {
+    --background: 210 40% 98%;
+    --foreground: 215 28% 7%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 28% 7%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 28% 7%;
+
+    --primary: 189 94% 43%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 215 20% 95%;
+    --secondary-foreground: 215 28% 7%;
+
+    --muted: 215 20% 95%;
+    --muted-foreground: 215 20% 45%;
+
+    --accent: 189 94% 43%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 215 20% 88%;
+    --input: 215 20% 95%;
+    --ring: 189 94% 43%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  /* Leaflet popup custom styling */
+  .leaflet-popup-content-wrapper {
+    @apply bg-card border border-border rounded-lg shadow-lg;
+  }
+
+  .leaflet-popup-content {
+    @apply m-0 text-foreground;
+  }
+
+  .leaflet-popup-tip {
+    @apply bg-card border border-border;
+  }
+
+  /* Custom gradient utilities */
+  .bg-gradient-seismic {
+    background: var(--gradient-seismic);
+  }
+
+  .bg-gradient-depth {
+    background: var(--gradient-depth);
+  }
+
+  .bg-gradient-warning {
+    background: var(--gradient-warning);
+  }
+}
