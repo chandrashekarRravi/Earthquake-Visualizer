@@ -2,7 +2,8 @@
 
 > **A comprehensive real-time earthquake monitoring and visualization web application featuring interactive maps, advanced filtering, and professional seismic data analysis.**
 
-![Earthquake Visualizer](https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?w=800&h=400&fit=crop&q=80)
+![Earthquake Visualizer](<img width="450" height="450" alt="image" src="https://github.com/user-attachments/assets/2787829e-6ef1-41d6-9740-c9ccebe648d4" />
+)
 
 [![CI Pipeline](https://github.com/your-username/earthquake-visualizer/actions/workflows/ci.yml/badge.svg)](https://github.com/your-username/earthquake-visualizer/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
